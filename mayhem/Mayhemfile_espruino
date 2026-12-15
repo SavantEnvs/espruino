@@ -1,0 +1,8 @@
+project: savantenvs/espruino
+target: espruino
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/espruino/testsuite
+cmds:
+  - cmd: /mayhem/bin_fuzz/espruino @@
+    timeout: 10

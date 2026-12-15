@@ -1,0 +1,9 @@
+project: savantenvs/espruino
+target: fuzz_regexp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_regexp/testsuite
+cmds:
+  - cmd: /mayhem/bin_fuzz/fuzz_regexp
+    libfuzzer: true
+    timeout: 10

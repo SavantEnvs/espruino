@@ -1,0 +1,102 @@
+[
+ {
+  "class": "__",
+  "name": "peek8"
+ },
+ {
+  "class": "__",
+  "name": "peek16"
+ },
+ {
+  "class": "__",
+  "name": "peek32"
+ },
+ {
+  "class": "__",
+  "name": "poke8"
+ },
+ {
+  "class": "__",
+  "name": "poke16"
+ },
+ {
+  "class": "__",
+  "name": "poke32"
+ },
+ {
+  "class": "E",
+  "name": "nativeCall"
+ },
+ {
+  "class": "E",
+  "name": "memoryArea"
+ },
+ {
+  "class": "E",
+  "name": "getAddressOf"
+ },
+ {
+  "class": "E",
+  "name": "reboot"
+ },
+ {
+  "class": "fs",
+  "name": "*"
+ },
+ {
+  "class": "File",
+  "name": "*"
+ },
+ {
+  "class": "net",
+  "name": "*"
+ },
+ {
+  "class": "http",
+  "name": "*"
+ },
+ {
+  "class": "httpSrv",
+  "name": "*"
+ },
+ {
+  "class": "httpSRq",
+  "name": "*"
+ },
+ {
+  "class": "httpSRs",
+  "name": "*"
+ },
+ {
+  "class": "httpCRq",
+  "name": "*"
+ },
+ {
+  "class": "httpCRs",
+  "name": "*"
+ },
+ {
+  "class": "Server",
+  "name": "*"
+ },
+ {
+  "class": "Socket",
+  "name": "*"
+ },
+ {
+  "class": "tls",
+  "name": "*"
+ },
+ {
+  "class": "dgram",
+  "name": "*"
+ },
+ {
+  "class": "dgramSocket",
+  "name": "*"
+ },
+ {
+  "class": "telnet",
+  "name": "*"
+ }
+]
