@@ -1,0 +1,1 @@
+`{"fn":"hello.txt","s":11}€Hello Worldrequire("Storage").read("hello.txt")

@@ -1,0 +1,3 @@
+setTimeout(function(){print("t")},10);
+E.on("packet",function(p){print(p)});
+edit(

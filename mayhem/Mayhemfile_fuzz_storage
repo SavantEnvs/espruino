@@ -1,0 +1,9 @@
+project: savantenvs/espruino
+target: fuzz_storage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_storage/testsuite
+cmds:
+  - cmd: /mayhem/bin_fuzz/fuzz_storage
+    libfuzzer: true
+    timeout: 10
